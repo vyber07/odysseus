@@ -594,5 +594,10 @@ try {
   console.error('[login-bg] failed:', e);
 }
 </script>
+<script type="module">
+// Vercel Speed Insights
+import { injectSpeedInsights } from '/static/lib/speed-insights.mjs';
+injectSpeedInsights();
+</script>
 </body>
 </html>
