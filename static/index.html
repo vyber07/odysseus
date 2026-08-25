@@ -2535,6 +2535,11 @@
 <script type="module" src="/static/app.js?v=20260630mdfontsize"></script>  <!-- app.js must be LAST -->
 <script type="module" src="/static/js/init.js"></script>
 <script type="module" src="/static/js/a11y.js"></script>
+<script type="module">
+// Vercel Speed Insights
+import { injectSpeedInsights } from '/static/lib/speed-insights.mjs';
+injectSpeedInsights();
+</script>
 <script nonce="{{CSP_NONCE}}">if('serviceWorker' in navigator){navigator.serviceWorker.register('/static/sw.js').catch(()=>{});}</script>
 </body>
 </html>
